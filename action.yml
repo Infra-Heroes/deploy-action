@@ -31,7 +31,7 @@ inputs:
   heroctl-version:
     description: "heroctl release to use."
     required: false
-    default: "v1.25.0"
+    default: "v1.36.0"
 outputs:
   url:
     description: "Public URL of the deployed app."
