@@ -35,7 +35,7 @@ jobs:
 
 The action first runs `heroctl validate` (problems in `hero.toml` show as annotations), then deploys and writes a summary to the job page.
 
-Output `url`: the public URL of the app.
+Output `url`: the public URL of the app, empty for an internal app.
 
 Without `image` the action builds the Docker image from your repository on the runner and pushes it to the Infra-Heroes registry; Docker is preinstalled on `ubuntu-latest`.
 
