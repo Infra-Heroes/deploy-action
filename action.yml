@@ -101,6 +101,8 @@ runs:
           echo "### Deployed to Infra-Heroes"
           echo ""
           echo "- Project: \`$PROJECT\`"
-          [ -n "$IMAGE" ] && echo "- Image: \`$IMAGE\`"
-          [ -n "$url" ] && echo "- URL: $url"
+          if [ -n "$IMAGE" ]; then echo "- Image: \`$IMAGE\`"; fi
+          # An internal app has no URL. As "[ ... ] && echo" this last line made the
+          # step fail after a deploy that had worked.
+          if [ -n "$url" ]; then echo "- URL: $url"; fi
         } >> "$GITHUB_STEP_SUMMARY"
